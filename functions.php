@@ -5,7 +5,9 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPL_THEME_VERSION', '1.0.0' );
+define( 'WPL_THEME_VERSION', '1.1.0' );
+
+require_once get_template_directory() . '/inc/updater.php';
 
 add_action( 'after_setup_theme', function () {
 	add_theme_support( 'title-tag' );
